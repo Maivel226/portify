@@ -5,7 +5,7 @@ Portify is a smart portfolio building and sharing platform for freelancers, stud
 <img width="1280" height="587" alt="image_2026-12-04_14-13-08" src="https://github.com/user-attachments/assets/e140188d-990a-4737-a553-fa04d3ae06da" />
 
 
-[Open the public preview](https://your-vercel-link.vercel.app)
+[Open the public preview](https://portify-woad.vercel.app/)
 
 ## What to explore
 
