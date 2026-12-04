@@ -6,7 +6,7 @@ Portify is a smart portfolio building and sharing platform for freelancers, stud
 
 
                                  
-                                 [Open the public preview](https://portify-woad.vercel.app/)
+   [Open the public preview](https://portify-woad.vercel.app/)
 
 ## What to explore
 
