@@ -2,6 +2,9 @@
 
 Portify is a smart portfolio building and sharing platform for freelancers, students, and job seekers. It enables users to organize personal info, projects, education, experience, skills, and a downloadable CV into one clean, shareable public link without writing code.
 
+<img width="1280" height="587" alt="image_2026-12-04_14-13-08" src="https://github.com/user-attachments/assets/e140188d-990a-4737-a553-fa04d3ae06da" />
+
+
 [Open the public preview](https://your-vercel-link.vercel.app)
 
 ## What to explore
@@ -13,7 +16,6 @@ Portify is a smart portfolio building and sharing platform for freelancers, stud
 | **Platform & backend** | User authentication, RESTful API endpoints, file upload handling, and relational/document data modeling via Prisma and Express |
 
 The public landing page and example portfolio previews are accessible without an account. Authenticated features require a running backend API and configured database connection.
-<img width="1280" height="587" alt="image_2026-12-04_14-13-08" src="https://github.com/user-attachments/assets/e140188d-990a-4737-a553-fa04d3ae06da" />
 
 
 ## Run locally
